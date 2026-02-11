@@ -1,0 +1,10 @@
+# WeChat Audio Tools Dependencies
+
+# Optional: Better SILK file support
+# pilk>=0.2.4
+
+# For building executables (optional)
+# pyinstaller>=5.0
+
+# Note: This project mainly uses Python standard library
+# External requirement: FFmpeg must be installed on the system

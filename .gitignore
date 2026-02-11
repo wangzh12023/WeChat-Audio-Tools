@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# PyInstaller
+*.manifest
+*.spec.bak
+
+# Test and temporary files
+*.amr
+*.silk
+*.slk
+*.mp3
+*.wav
+*.pcm
+temp*.*
+output.txt
+test_*.silk
+test_*.amr
+test_*.mp3
+test_debug.py
+conversion_test_report.md
+
+# Distribution
+dist.zip
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep the dist folder for releases but ignore its contents
+# Uncomment if you want to include releases in the repo:
+# !dist/.gitkeep
